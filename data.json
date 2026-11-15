@@ -1,7 +1,7 @@
 {
  "routes": [
   {
-   "detail": "Mansehra district police closed the Naran–Babusar road on 11 Nov after heavy snowfall; it may stay shut for the winter season. Traffic up to Naran remains open.",
+   "detail": "Mansehra district police closed the Naran–Babusar road on 11 Nov after heavy snowfall; more than four feet of snow has fallen and the pass is unlikely to reopen until next summer. Traffic up to Naran remains open.",
    "id": "babusar",
    "lat": 35.15,
    "lon": 74.05,
@@ -9,9 +9,9 @@
    "reason": "Heavy snowfall — closed by police",
    "reports": null,
    "slug": "babusar-top",
-   "source": "District police / Dawn, 12 Nov 2026",
+   "source": "District police / Dawn, 13 Nov 2026 · The Express Tribune, 15 Nov 2026",
    "status": "closed",
-   "updatedISO": "2026-11-12T08:30:00+05:00"
+   "updatedISO": "2026-11-15T08:19:00+05:00"
   },
   {
    "detail": "Normal traffic both ways; the year-round route into Gilgit-Baltistan while Babusar is closed.",
@@ -27,17 +27,17 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   },
   {
-   "detail": "Open for all traffic; expect sub-zero temperatures and wind at Khunjerab Pass (4,693m).",
+   "detail": "Heavy snowfall on 13–14 Nov stranded passengers, tourists and cargo at Khunjerab Top; three containers skidded off the KKH on snow and ice (about 4 in). GB police advise against travel towards Khunjerab until conditions improve; FWO snow clearance has been appealed for. Road south of Sost remains open.",
    "id": "kkh-gilgit-khunjerab",
    "lat": 36.85,
    "lon": 75.42,
    "name": "KKH — Gilgit to Khunjerab",
-   "reason": "Clear to the border",
+   "reason": "Heavy snow — traffic halted at the pass",
    "reports": null,
    "slug": "kkh-gilgit-khunjerab",
-   "source": "North Live launch report",
-   "status": "open",
-   "updatedISO": "2026-11-12T08:30:00+05:00"
+   "source": "Dawn, 14 Nov 2026",
+   "status": "caution",
+   "updatedISO": "2026-11-15T08:19:00+05:00"
   },
   {
    "detail": "Advisory: rockfall-prone stretches near Stak — travel in daylight and check before night driving.",
@@ -66,17 +66,17 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   },
   {
-   "detail": "Naran town is reachable and receiving snowfall tourists; the road beyond Bassal towards Babusar is closed by police.",
+   "detail": "A massive landslide at Hassa (Balakot) on 14 Nov blocked the Mansehra–Naran–Jalkhad Road; light traffic is diverted via the Hassa suspension bridge and heavy vehicles via Garhi Habibullah while NHA clears the debris — reopening possible tonight if sliding stops. A glacier also rolled down onto the road at Barawai, and the Naran–Saiful Muluk road is closed to 4WDs. The road beyond Bassal towards Babusar stays closed by police.",
    "id": "naran",
    "lat": 34.91,
    "lon": 73.65,
    "name": "Naran & Kaghan Valley",
-   "reason": "Open to Naran — snow beyond",
+   "reason": "Landslide at Hassa — main road blocked, diversion only",
    "reports": null,
    "slug": "naran",
-   "source": "District police / The News, 12 Nov 2026",
+   "source": "The News / Dawn, 15 Nov 2026",
    "status": "caution",
-   "updatedISO": "2026-11-12T08:30:00+05:00"
+   "updatedISO": "2026-11-15T08:19:00+05:00"
   },
   {
    "detail": "Advisory: icy patches after Gahkuch before 10am in winter — drive slow.",
@@ -111,5 +111,5 @@
   "source": "PMD advisory, 11 Nov 2026 · IMD forecast, 13 Nov 2026",
   "updatedISO": "2026-11-14T08:18:00+05:00"
  },
- "updated": "2026-11-14T08:18:00+05:00"
+ "updated": "2026-11-15T08:19:00+05:00"
 }
