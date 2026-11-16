@@ -66,7 +66,7 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   },
   {
-   "detail": "A massive landslide at Hassa (Balakot) on 14 Nov blocked the Mansehra–Naran–Jalkhad Road; light traffic is diverted via the Hassa suspension bridge and heavy vehicles via Garhi Habibullah while NHA clears the debris — reopening possible tonight if sliding stops. A glacier also rolled down onto the road at Barawai, and the Naran–Saiful Muluk road is closed to 4WDs. The road beyond Bassal towards Babusar stays closed by police.",
+   "detail": "A massive landslide at Hassa (Balakot) on 14 Nov blocked the Mansehra–Naran–Jalkhad Road; light traffic is diverted via the Hassa suspension bridge and heavy vehicles via Garhi Habibullah while NHA clears the debris — no reopening reported yet. On 16 Nov the Mansehra deputy commissioner formally closed the Naran–Saiful Malook road to all traffic until further orders (over two feet of snow, landslide risk). A glacier also rolled down onto the road at Barawai. The road beyond Bassal towards Babusar stays closed by police; the Kaghan Highway remains open up to Naran.",
    "id": "naran",
    "lat": 34.91,
    "lon": 73.65,
@@ -74,9 +74,9 @@
    "reason": "Landslide at Hassa — main road blocked, diversion only",
    "reports": null,
    "slug": "naran",
-   "source": "The News / Dawn, 15 Nov 2026",
+   "source": "The Express Tribune, 16 Nov 2026 · The News / Dawn, 15 Nov 2026",
    "status": "caution",
-   "updatedISO": "2026-11-15T08:19:00+05:00"
+   "updatedISO": "2026-11-16T08:19:00+05:00"
   },
   {
    "detail": "Advisory: icy patches after Gahkuch before 10am in winter — drive slow.",
@@ -105,11 +105,6 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   }
  ],
- "alert": {
-  "title": "Weather alert — Gilgit-Baltistan, 14–15 Nov",
-  "text": "PMD advisory: rain, wind and thunderstorms with snow over the hills across Gilgit-Baltistan until the afternoon of Sat 14 Nov; isolated rain and mountain snow may linger in places. IMD: isolated to scattered rain/snow over GB on 14–15 Nov, with thunderstorms, lightning and gusty winds (40–50 km/h, gusting to 60) possible — a yellow warning is in force for the region. Rain and snow may trigger landslides and slippery roads in the hills; check before travel. The spell eases after 15 Nov, with generally dry weather ahead.",
-  "source": "PMD advisory, 11 Nov 2026 · IMD forecast, 13 Nov 2026",
-  "updatedISO": "2026-11-14T08:18:00+05:00"
- },
- "updated": "2026-11-15T08:19:00+05:00"
+ "alert": null,
+ "updated": "2026-11-16T08:19:00+05:00"
 }
