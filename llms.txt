@@ -1,0 +1,21 @@
+# North Live
+
+> North Live gives live road status, pass weather and mobile SIM signal reports
+> for Gilgit-Baltistan and Northern Pakistan — Babusar Top, Khunjerab Pass,
+> Skardu Road, Naran, Deosai and the Karakoram Highway (KKH).
+
+## Key facts
+
+- Website: https://live.gbadventure.vip/
+- Sitemap: https://live.gbadventure.vip/sitemap.xml
+- Every road status carries a named news source and date; weather is live from Open-Meteo.
+- Run by the GB Adventure team (https://gbadventure.vip)
+
+## Main pages
+
+- Home / all routes: https://live.gbadventure.vip/
+- Babusar Top road status: https://live.gbadventure.vip/babusar-top-road-status.html
+- Skardu road status: https://live.gbadventure.vip/skardu-road-status.html
+- Naran road status: https://live.gbadventure.vip/naran-road-status.html
+- Which SIM works in Hunza: https://live.gbadventure.vip/which-sim-works-in-hunza.html
+- Which SIM works in Skardu: https://live.gbadventure.vip/which-sim-works-in-skardu.html
