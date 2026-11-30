@@ -98,7 +98,7 @@ ROUTE_EXTRA = {
         "h1": "Is Babusar Top Open Today?",
         "context": "Babusar Top (about 4,170m) is the seasonal shortcut between Naran in the Kaghan Valley and Chilas on the Karakoram Highway. Because it is high, exposed and avalanche-prone in winter, it is one of the first passes in Pakistan to close and one of the last to reopen. Until it opens again in summer, all Gilgit-Baltistan traffic uses the Karakoram Highway.",
         "alt": "Best alternative while Babusar is closed: the Karakoram Highway via Besham and Chilas — open all year.",
-        "sig": "naran", "related": ["naran", "kkh-chilas-gilgit", "deosai"],
+        "sig": "naran", "related": ["naran", "kkh-chilas-gilgit", "deosai", "skardu-road"],
         "faqs": [
             ["Is Babusar Top open in November?",
              "No. Babusar Top was closed by Mansehra district police on 11 November 2026 after heavy snowfall, and in a normal year the pass shuts for winter with the first heavy snow in late October or November. It does not reopen until the summer season."],
@@ -132,7 +132,7 @@ ROUTE_EXTRA = {
         "h1": "Is the KKH from Gilgit to Khunjerab Open Today?",
         "context": "From Gilgit the KKH climbs through Hunza — Karimabad, Gulmit and Passu — to Sost and the Khunjerab Pass, the highest paved international border crossing in the world at 4,693m. It is one of the great drives of Pakistan, and in winter its upper section is a serious high-altitude journey.",
         "alt": "",
-        "sig": "karimabad", "related": ["kkh-chilas-gilgit", "gilgit-ghizer", "babusar"],
+        "sig": "karimabad", "related": ["kkh-chilas-gilgit", "gilgit-ghizer", "babusar", "skardu-road"],
         "faqs": [
             ["Is Khunjerab Pass open today?",
              "The road from Gilgit to Khunjerab is open for traffic (North Live launch report, 12 November 2026). Expect sub-zero temperatures and strong wind at the pass itself, which sits at 4,693m."],
@@ -183,7 +183,7 @@ ROUTE_EXTRA = {
         "h1": "Is Naran Open Today?",
         "context": "Naran is the busy hub of the Kaghan Valley — the jumping-off point for Lake Saiful Muluk, Lalazar and the Babusar road. In November the crowds are gone, the first snow has arrived, and the valley splits in two: Naran itself open for snowfall trips, everything above Bassal closed until summer.",
         "alt": "Heading to Gilgit-Baltistan? Use the Karakoram Highway via Besham–Chilas while Babusar Top is closed.",
-        "sig": "naran", "related": ["babusar", "kkh-chilas-gilgit", "deosai"],
+        "sig": "naran", "related": ["babusar", "kkh-chilas-gilgit", "deosai", "skardu-road"],
         "faqs": [
             ["Is Naran open today?",
              "Yes — Naran town is reachable by road and is receiving tourists coming for the early snowfall (District police / The News, 12 November 2026). The closure in the valley is further up, beyond Bassal towards Babusar Top."],
@@ -200,7 +200,7 @@ ROUTE_EXTRA = {
         "h1": "Is the Gilgit to Ghizer Road Open Today?",
         "context": "The Gilgit–Ghizer road follows the Gilgit River west through Singul and Gahkuch towards Phander's trout streams and, in summer, over Shandur to Chitral. In winter it is a lifeline for Ghizer's villages — open, but demanding respect on icy morning bends.",
         "alt": "",
-        "sig": "gilgit", "related": ["kkh-gilgit-khunjerab", "kkh-chilas-gilgit", "fairy-meadows"],
+        "sig": "gilgit", "related": ["kkh-gilgit-khunjerab", "kkh-chilas-gilgit", "fairy-meadows", "skardu-road"],
         "faqs": [
             ["Is the Gilgit to Ghizer road open today?",
              "Yes — the road is open, with a winter caution for icy patches after Gahkuch in the early morning (North Live advisory, 12 November 2026). If you can, start after 10am when the sun has softened the ice."],
