@@ -107,7 +107,7 @@ ROUTE_EXTRA = {
             ["Which route is open to Gilgit in winter?",
              "The Karakoram Highway via Besham and Chilas is the year-round route into Gilgit-Baltistan. It is longer than the Babusar shortcut, but it stays open through winter, apart from short landslide or fog closures."],
             ["Can I still reach Naran if Babusar Top is closed?",
-             "Yes. The road up to Naran town remains open and Naran receives snowfall tourists in November. The police closure is beyond Bassal, on the climb towards Babusar Top."],
+             "No — not this winter. The Mansehra district administration closed the whole Kaghan Valley to all traffic on 2 December 2026 until next summer, so the road to Naran town is shut too. The police closure is no longer just beyond Bassal."],
         ],
     },
     "kkh-chilas-gilgit": {
@@ -181,16 +181,16 @@ ROUTE_EXTRA = {
     "naran": {
         "title": "Is Naran Open Today? Kaghan Valley Road Status — North Live",
         "h1": "Is Naran Open Today?",
-        "context": "Naran is the busy hub of the Kaghan Valley — the jumping-off point for Lake Saiful Muluk, Lalazar and the Babusar road. In November the crowds are gone, the first snow has arrived, and the valley splits in two: Naran itself open for snowfall trips, everything above Bassal closed until summer.",
+        "context": "Naran is the busy hub of the Kaghan Valley — the jumping-off point for Lake Saiful Muluk, Lalazar and the Babusar road. On 2 December 2026 the district administration closed the whole valley to all traffic until next summer, so Naran town itself is now shut for the season too; the road had previously stayed open up to Naran.",
         "alt": "Heading to Gilgit-Baltistan? Use the Karakoram Highway via Besham–Chilas while Babusar Top is closed.",
         "sig": "naran", "related": ["babusar", "kkh-chilas-gilgit", "deosai", "skardu-road"],
         "faqs": [
             ["Is Naran open today?",
-             "Yes — Naran town is reachable by road and is receiving tourists coming for the early snowfall (District police / The News, 12 November 2026). The closure in the valley is further up, beyond Bassal towards Babusar Top."],
+             "No. On 2 December 2026 the Mansehra district administration closed the whole Kaghan Valley to all traffic until next summer — the Mansehra–Naran–Jalkhad Road is shut from Plandrian, so Naran town is no longer reachable. The valley is expected to reopen next summer (Dawn, 2 December 2026)."],
             ["Can I drive from Naran to Babusar Top now?",
              "No. District police closed the road beyond Bassal on 11 November 2026 after heavy snowfall made the climb to Babusar Top dangerous. The pass is expected to stay closed for the winter season."],
             ["Does the road to Naran close in winter?",
-             "The road to Naran usually stays open longer than the Babusar section, but heavy snow spells can close it temporarily, and most hotels shut for the deep winter. Check the status here on the day you travel."],
+             "Yes — and this winter it closed early and completely: on 2 December 2026 the district administration sealed the whole Kaghan Valley to all traffic until next summer. In a normal year the road to Naran stays open longer than the Babusar section, but heavy snow spells can close it temporarily, and most hotels shut for the deep winter."],
             ["Which SIM works in Naran?",
              "Zong works best in Naran, with good Telenor and Jazz cover in town. SCOM is a Gilgit-Baltistan and AJK network and is only patchy here in the Kaghan Valley (Khyber Pakhtunkhwa), so do not rely on it."],
         ],
@@ -406,6 +406,10 @@ def head(title, desc, canonical, jsonld=""):
 <meta property="og:title" content=\"""" + title + """\">
 <meta property="og:description" content=\"""" + desc + """\">
 <meta property="og:url" content=\"""" + canonical + """\">
+<meta property="og:image" content="https://live.gbadventure.vip/icon-512.png">
+<meta name="twitter:title" content=\"""" + title + """\">
+<meta name="twitter:description" content=\"""" + desc + """\">
+<meta name="twitter:image" content="https://live.gbadventure.vip/icon-512.png">
 <meta name="twitter:card" content="summary">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0B3524">
@@ -585,6 +589,8 @@ def route_page(r, routes_by_id):
     canonical = BASE + "/" + fname
     desc = (r["name"] + " road update today — open or closed? Live status: " + r["reason"] +
             ". Current weather and answers — North Live, November 2026.")
+    if len(desc) > 160:  # keep meta descriptions <=160 chars (dated suffix dropped first)
+        desc = desc.replace(" — North Live, November 2026.", ".")
     meta = "Source: " + r["source"] + ("" if "2026" in r["source"] else " · 12 Nov 2026")
     sig = SIGNALS[ex["sig"]]
     alt = ""
@@ -618,7 +624,7 @@ def signal_page(key, s, routes_by_id):
     canonical = BASE + "/" + s["page"]
     title = "Which SIM Works in " + s["short"] + "? SCOM, Zong, Jazz Coverage — North Live"
     desc = ("Which SIM works in " + s["short"] + "? SCOM, Zong, Jazz, Telenor and Ufone coverage in " +
-            s["place"] + " compared — 4G availability, the best network and the dead zones. North Live, November 2026.")
+            s["place"] + " compared — 4G availability, the best network and the dead zones.")
     rows = ""
     for name, bars, note in s["carriers"]:
         bt = "No signal" if bars == 0 else str(bars) + "/4 bars"

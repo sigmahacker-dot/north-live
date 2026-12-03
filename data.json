@@ -66,17 +66,17 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   },
   {
-   "detail": "A massive landslide at Hassa (Balakot) on 14 Nov blocked the Mansehra–Naran–Jalkhad Road; light traffic is diverted via the Hassa suspension bridge and heavy vehicles via Garhi Habibullah while NHA clears the debris — no reopening reported yet. On 16 Nov the Mansehra deputy commissioner formally closed the Naran–Saiful Malook road to all traffic until further orders (over two feet of snow, landslide risk). A glacier also rolled down onto the road at Barawai. The road beyond Bassal towards Babusar stays closed by police; the Kaghan Highway remains open up to Naran.",
+   "detail": "On 2 Dec the Mansehra district administration closed Kaghan Valley to ALL traffic until next summer: the Mansehra–Naran–Jalkhad Road, which had been open up to Naran, is now closed from Plandrian with immediate effect (icy, hazardous conditions; notification by the Assistant Commissioner, Balakot, on NHA/KDA/police recommendation). The Naran–Saiful Malook road was already closed on 16 Nov until further orders. Temperatures are below zero; local residents may be allowed towards Naran in emergencies only with police approval. The Hassa landslide diversion of 14 Nov is superseded by this full closure.",
    "id": "naran",
    "lat": 34.91,
    "lon": 73.65,
    "name": "Naran & Kaghan Valley",
-   "reason": "Landslide at Hassa — main road blocked, diversion only",
+   "reason": "Valley sealed — closed to all traffic until next summer",
    "reports": null,
    "slug": "naran",
-   "source": "The Express Tribune, 16 Nov 2026 · The News / Dawn, 15 Nov 2026",
-   "status": "caution",
-   "updatedISO": "2026-11-16T08:19:00+05:00"
+   "source": "Dawn, 2 Dec 2026 · The Express Tribune, 2 Dec 2026",
+   "status": "closed",
+   "updatedISO": "2026-12-03T08:17:00+05:00"
   },
   {
    "detail": "Advisory: icy patches after Gahkuch before 10am in winter — drive slow.",
@@ -105,6 +105,11 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   }
  ],
- "alert": null,
- "updated": "2026-11-16T08:19:00+05:00"
+ "alert": {
+  "title": "Weather alert — Gilgit-Baltistan, 3–6 Dec",
+  "text": "A westerly wave reaches the upper parts of the country this evening (Thu 3 Dec) and persists until Sun morning, 6 Dec. Intermittent rain and wind, with snowfall over the hills, are expected in Gilgit-Baltistan — Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar — from Fri to Sun morning. PMD warns snowfall may make roads slippery in Naran, Kaghan, Hunza, Skardu and Astore on Fri 4 and Sat 5 Dec, and daytime temperatures may drop by 3–5°C. Tourists are advised to remain cautious.",
+  "source": "PMD advisory, 2 Dec 2026",
+  "updatedISO": "2026-12-03T08:17:00+05:00"
+ },
+ "updated": "2026-12-03T08:17:00+05:00"
 }
