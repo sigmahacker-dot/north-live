@@ -106,10 +106,10 @@
   }
  ],
  "alert": {
-  "title": "Weather alert — Gilgit-Baltistan, 3–6 Dec",
-  "text": "A westerly wave reaches the upper parts of the country this evening (Thu 3 Dec) and persists until Sun morning, 6 Dec. Intermittent rain and wind, with snowfall over the hills, are expected in Gilgit-Baltistan — Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar — from Fri to Sun morning. PMD warns snowfall may make roads slippery in Naran, Kaghan, Hunza, Skardu and Astore on Fri 4 and Sat 5 Dec, and daytime temperatures may drop by 3–5°C. Tourists are advised to remain cautious.",
-  "source": "PMD advisory, 2 Dec 2026",
-  "updatedISO": "2026-12-03T08:17:00+05:00"
+  "title": "Weather alert — Gilgit-Baltistan, 9–11 Dec",
+  "text": "A fresh westerly wave reaches the country's western regions on Tue 8 Dec evening. Rain and snowfall over the hills are expected in Gilgit-Baltistan on Wed 9 Dec, becoming widespread on Thu 10 Dec, with isolated rain and snowfall over the hills on Fri 11 Dec. PMD advises tourists to remain cautious — snowfall may make mountain roads slippery.",
+  "source": "PMD weekly weather outlook, 6 Dec 2026",
+  "updatedISO": "2026-12-09T08:27:00+05:00"
  },
- "updated": "2026-12-03T08:17:00+05:00"
+ "updated": "2026-12-09T08:27:00+05:00"
 }
