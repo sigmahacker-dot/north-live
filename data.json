@@ -27,17 +27,17 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   },
   {
-   "detail": "Heavy snowfall on 13–14 Nov stranded passengers, tourists and cargo at Khunjerab Top; three containers skidded off the KKH on snow and ice (about 4 in). GB police advise against travel towards Khunjerab until conditions improve; FWO snow clearance has been appealed for. Road south of Sost remains open.",
+   "detail": "Fresh snowfall on 5–6 Dec left heavy snow on the road beyond Dhee headquarters towards Khunjerab Top, and snow-removal machinery was deployed to clear the route. Hunza police advise against travel beyond Dhee for motorcycles and small vehicles — four-wheel-drive vehicles can navigate the snow-packed road. The pass remains weather-dependent; road south of Sost remains open.",
    "id": "kkh-gilgit-khunjerab",
    "lat": 36.85,
    "lon": 75.42,
    "name": "KKH — Gilgit to Khunjerab",
-   "reason": "Heavy snow — traffic halted at the pass",
+   "reason": "Heavy snow — police advise against small vehicles beyond Dhee",
    "reports": null,
    "slug": "kkh-gilgit-khunjerab",
-   "source": "Dawn, 14 Nov 2026",
+   "source": "Dawn, 6 Dec 2026",
    "status": "caution",
-   "updatedISO": "2026-11-15T08:19:00+05:00"
+   "updatedISO": "2026-12-10T08:30:00+05:00"
   },
   {
    "detail": "Advisory: rockfall-prone stretches near Stak — travel in daylight and check before night driving.",
@@ -66,7 +66,7 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   },
   {
-   "detail": "On 2 Dec the Mansehra district administration closed Kaghan Valley to ALL traffic until next summer: the Mansehra–Naran–Jalkhad Road, which had been open up to Naran, is now closed from Plandrian with immediate effect (icy, hazardous conditions; notification by the Assistant Commissioner, Balakot, on NHA/KDA/police recommendation). The Naran–Saiful Malook road was already closed on 16 Nov until further orders. Temperatures are below zero; local residents may be allowed towards Naran in emergencies only with police approval. The Hassa landslide diversion of 14 Nov is superseded by this full closure.",
+   "detail": "On 2 Dec the Mansehra district administration closed Kaghan Valley to ALL traffic until next summer: the Mansehra–Naran–Jalkhad Road, which had been open up to Naran, is now closed from Plandrian with immediate effect (icy, hazardous conditions; notification by the Assistant Commissioner, Balakot, on NHA/KDA/police recommendation). The Naran–Saiful Malook road was already closed on 16 Nov until further orders. Temperatures are below zero; local residents may be allowed towards Naran in emergencies only with police approval. The Hassa landslide diversion of 14 Nov is superseded by this full closure. Heavy snowfall on 8–10 Dec stranded tourist vehicles on Shogran Road; KDA rescue teams were evacuating visitors.",
    "id": "naran",
    "lat": 34.91,
    "lon": 73.65,
@@ -74,9 +74,9 @@
    "reason": "Valley sealed — closed to all traffic until next summer",
    "reports": null,
    "slug": "naran",
-   "source": "Dawn, 2 Dec 2026 · The Express Tribune, 2 Dec 2026",
+   "source": "Dawn, 2 Dec 2026 · The Express Tribune, 2 Dec 2026 · 92 News, 10 Dec 2026",
    "status": "closed",
-   "updatedISO": "2026-12-03T08:17:00+05:00"
+   "updatedISO": "2026-12-10T08:30:00+05:00"
   },
   {
    "detail": "Advisory: icy patches after Gahkuch before 10am in winter — drive slow.",
@@ -111,5 +111,5 @@
   "source": "PMD weekly weather outlook, 6 Dec 2026",
   "updatedISO": "2026-12-09T08:27:00+05:00"
  },
- "updated": "2026-12-09T08:27:00+05:00"
+ "updated": "2026-12-10T08:30:00+05:00"
 }
