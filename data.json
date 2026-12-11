@@ -1,4 +1,10 @@
 {
+ "alert": {
+  "source": "PMD advisory, 7 Dec 2026 (reported Dawn, 8 Dec 2026) · Dawn, 11 Dec 2026",
+  "text": "Intermittent rain and wind with snowfall over the hills are expected across Gilgit-Baltistan — Diamer, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar — on Thu 10 and Fri 11 Dec, with daytime temperatures dropping 3–5°C. PMD warns snowfall may make roads slippery in Astore, Hunza and Skardu (and in Naran/Kaghan). Snowfall began across GB early Thu and landslides have already closed sections of the KKH — check road status before travelling.",
+  "title": "Weather alert — Gilgit-Baltistan, 10–11 Dec",
+  "updatedISO": "2026-12-11T08:25:00+05:00"
+ },
  "routes": [
   {
    "detail": "Mansehra district police closed the Naran–Babusar road on 11 Nov after heavy snowfall; more than four feet of snow has fallen and the pass is unlikely to reopen until next summer. Traffic up to Naran remains open.",
@@ -14,30 +20,30 @@
    "updatedISO": "2026-11-15T08:19:00+05:00"
   },
   {
-   "detail": "Normal traffic both ways; the year-round route into Gilgit-Baltistan while Babusar is closed.",
+   "detail": "The Karakoram Highway was completely closed to all types of traffic in the Barseen area of Kohistan district, near Diamer district, after a rainfall-triggered landslide on Thu 10 Dec. GB police barred private and public transport, passenger buses and heavy vehicles from the affected section; hundreds of passengers travelling to and from Gilgit-Baltistan were stranded on both sides. This blocks the southern KKH approach towards Chilas and Gilgit until the landslide is cleared.",
    "id": "kkh-chilas-gilgit",
    "lat": 35.42,
    "lon": 74.09,
    "name": "KKH — Chilas to Gilgit",
-   "reason": "Dry & clear",
+   "reason": "Landslide at Barseen — closed to all traffic",
    "reports": null,
    "slug": "kkh-chilas-gilgit",
-   "source": "North Live launch report",
-   "status": "open",
-   "updatedISO": "2026-11-12T08:30:00+05:00"
+   "source": "Dawn, 11 Dec 2026",
+   "status": "closed",
+   "updatedISO": "2026-12-11T08:25:00+05:00"
   },
   {
-   "detail": "Fresh snowfall on 5–6 Dec left heavy snow on the road beyond Dhee headquarters towards Khunjerab Top, and snow-removal machinery was deployed to clear the route. Hunza police advise against travel beyond Dhee for motorcycles and small vehicles — four-wheel-drive vehicles can navigate the snow-packed road. The pass remains weather-dependent; road south of Sost remains open.",
+   "detail": "GB police closed the Karakoram Highway to all traffic after a landslide at Hassanabad in Hunza on Thu 10 Dec. Landslides also disrupted traffic at Pissan in Nagar district, and traffic remained suspended on sections of the highway in Gojal following snowfall. Intermittent snowfall across GB on Thu left up to six inches in upper areas and around three inches in lower areas, including Hunza and Nagar. Earlier advice still applies beyond Dhee towards Khunjerab Top: heavy snow from 5-6 Dec made the road unsafe for motorcycles and small vehicles, with four-wheel-drive vehicles able to navigate the snow-packed road.",
    "id": "kkh-gilgit-khunjerab",
    "lat": 36.85,
    "lon": 75.42,
    "name": "KKH — Gilgit to Khunjerab",
-   "reason": "Heavy snow — police advise against small vehicles beyond Dhee",
+   "reason": "Landslide at Hassanabad — closed to all traffic; Gojal suspended",
    "reports": null,
    "slug": "kkh-gilgit-khunjerab",
-   "source": "Dawn, 6 Dec 2026",
-   "status": "caution",
-   "updatedISO": "2026-12-10T08:30:00+05:00"
+   "source": "Dawn, 11 Dec 2026 · Dawn, 6 Dec 2026",
+   "status": "closed",
+   "updatedISO": "2026-12-11T08:25:00+05:00"
   },
   {
    "detail": "Advisory: rockfall-prone stretches near Stak — travel in daylight and check before night driving.",
@@ -79,17 +85,17 @@
    "updatedISO": "2026-12-10T08:30:00+05:00"
   },
   {
-   "detail": "Advisory: icy patches after Gahkuch before 10am in winter — drive slow.",
+   "detail": "Heavy snowfall in Ghizer district on Thu 10 Dec made roads extremely slippery and several vehicles were stranded; road connectivity to remote areas was also disrupted. Snowfall was reported across Ghizer as part of the GB-wide spell (up to six inches in upper areas, around three inches in lower areas). Advisory: icy patches after Gahkuch before 10am in winter — drive slow and avoid unnecessary travel until roads are cleared.",
    "id": "gilgit-ghizer",
    "lat": 36.18,
    "lon": 73.77,
    "name": "Gilgit to Ghizer",
-   "reason": "Icy patches in the morning",
+   "reason": "Heavy snowfall — roads extremely slippery, vehicles stranded",
    "reports": null,
    "slug": "gilgit-ghizer",
-   "source": "North Live advisory",
+   "source": "Dawn, 11 Dec 2026",
    "status": "caution",
-   "updatedISO": "2026-11-12T08:30:00+05:00"
+   "updatedISO": "2026-12-11T08:25:00+05:00"
   },
   {
    "detail": "The Raikot–Tattu jeep track runs in winter only in good weather; confirm with local jeep operators before going.",
@@ -105,11 +111,5 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   }
  ],
- "alert": {
-  "title": "Weather alert — Gilgit-Baltistan, 9–11 Dec",
-  "text": "A fresh westerly wave reaches the country's western regions on Tue 8 Dec evening. Rain and snowfall over the hills are expected in Gilgit-Baltistan on Wed 9 Dec, becoming widespread on Thu 10 Dec, with isolated rain and snowfall over the hills on Fri 11 Dec. PMD advises tourists to remain cautious — snowfall may make mountain roads slippery.",
-  "source": "PMD weekly weather outlook, 6 Dec 2026",
-  "updatedISO": "2026-12-09T08:27:00+05:00"
- },
- "updated": "2026-12-10T08:30:00+05:00"
+ "updated": "2026-12-11T08:25:00+05:00"
 }
