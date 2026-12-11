@@ -7,7 +7,7 @@
  },
  "routes": [
   {
-   "detail": "Mansehra district police closed the Naran–Babusar road on 11 Nov after heavy snowfall; more than four feet of snow has fallen and the pass is unlikely to reopen until next summer. Traffic up to Naran remains open.",
+   "detail": "Mansehra district police closed the Naran–Babusar road on 11 Nov after heavy snowfall; more than four feet of snow has fallen and the pass is unlikely to reopen until next summer. The Kaghan Valley road to Naran is also closed: on 2 Dec the Mansehra district administration sealed the valley to all traffic until next summer.",
    "id": "babusar",
    "lat": 35.15,
    "lon": 74.05,
@@ -15,9 +15,9 @@
    "reason": "Heavy snowfall — closed by police",
    "reports": null,
    "slug": "babusar-top",
-   "source": "District police / Dawn, 13 Nov 2026 · The Express Tribune, 15 Nov 2026",
+   "source": "District police / Dawn, 13 Nov 2026 · The Express Tribune, 15 Nov 2026 · Dawn, 2 Dec 2026 (Kaghan Valley closure)",
    "status": "closed",
-   "updatedISO": "2026-11-15T08:19:00+05:00"
+   "updatedISO": "2026-12-11T09:50:00+05:00"
   },
   {
    "detail": "The Karakoram Highway was completely closed to all types of traffic in the Barseen area of Kohistan district, near Diamer district, after a rainfall-triggered landslide on Thu 10 Dec. GB police barred private and public transport, passenger buses and heavy vehicles from the affected section; hundreds of passengers travelling to and from Gilgit-Baltistan were stranded on both sides. This blocks the southern KKH approach towards Chilas and Gilgit until the landslide is cleared.",

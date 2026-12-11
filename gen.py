@@ -3,10 +3,11 @@
 and robots.txt from data.json + the SIGNALS table below. No dependencies."""
 import json
 import os
+import re
+from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://live.gbadventure.vip"
-LASTMOD = "2026-11-12"
 WA = "https://wa.me/923555101279?text=North%20Live%20report%3A%20"
 GB = "https://gbadventure.vip"
 
@@ -97,7 +98,7 @@ ROUTE_EXTRA = {
         "title": "Is Babusar Top Open Today? Live Road Status — North Live",
         "h1": "Is Babusar Top Open Today?",
         "context": "Babusar Top (about 4,170m) is the seasonal shortcut between Naran in the Kaghan Valley and Chilas on the Karakoram Highway. Because it is high, exposed and avalanche-prone in winter, it is one of the first passes in Pakistan to close and one of the last to reopen. Until it opens again in summer, all Gilgit-Baltistan traffic uses the Karakoram Highway.",
-        "alt": "Best alternative while Babusar is closed: the Karakoram Highway via Besham and Chilas — open all year.",
+        "alt": "Best alternative while Babusar is closed: the Karakoram Highway via Besham and Chilas — check its live status on this site before travelling, as landslides can close it at short notice.",
         "sig": "naran", "related": ["naran", "kkh-chilas-gilgit", "deosai", "skardu-road"],
         "faqs": [
             ["Is Babusar Top open in November?",
@@ -165,7 +166,7 @@ ROUTE_EXTRA = {
         "title": "Is Deosai Open Today? Live Road Status — North Live",
         "h1": "Is Deosai Open Today?",
         "context": "Deosai — the 'Land of Giants' — is one of the world's highest plateaus, averaging over 4,000m, famous for Sheosar Lake, wildflowers in July and Himalayan brown bears. That altitude is exactly why its season is short: for more than half the year it is a snowbound wilderness.",
-        "alt": "Want Skardu instead? The S-1 Skardu Road from the KKH stays open in winter — check its live status below.",
+        "alt": "Want Skardu instead? The S-1 Skardu Road from the KKH is the winter route — check its live status below before travelling.",
         "sig": "skardu", "related": ["skardu-road", "babusar", "fairy-meadows"],
         "faqs": [
             ["Is Deosai open in November?",
@@ -182,7 +183,7 @@ ROUTE_EXTRA = {
         "title": "Is Naran Open Today? Kaghan Valley Road Status — North Live",
         "h1": "Is Naran Open Today?",
         "context": "Naran is the busy hub of the Kaghan Valley — the jumping-off point for Lake Saiful Muluk, Lalazar and the Babusar road. On 2 December 2026 the district administration closed the whole valley to all traffic until next summer, so Naran town itself is now shut for the season too; the road had previously stayed open up to Naran.",
-        "alt": "Heading to Gilgit-Baltistan? Use the Karakoram Highway via Besham–Chilas while Babusar Top is closed.",
+        "alt": "Heading to Gilgit-Baltistan? The Karakoram Highway via Besham–Chilas is the route while Babusar Top is closed — check its live status on this site first.",
         "sig": "naran", "related": ["babusar", "kkh-chilas-gilgit", "deosai", "skardu-road"],
         "faqs": [
             ["Is Naran open today?",
@@ -461,7 +462,7 @@ NAV = """
 
 FOOT = """
   <button class="appfoot" onclick="window.nlInstall&&window.nlInstall()"><i class="fa-solid fa-mobile-screen"></i> Get the free app</button>
-  <p class="foot"><b>North Live</b> — a GB Adventure service.<br>Launch data — statuses from public reports &amp; officials, 12 Nov 2026. Report changes on WhatsApp.<br>Statuses are reports, not guarantees — check locally before a high pass in bad weather.</p>
+  <p class="foot"><b>North Live</b> — a GB Adventure service.<br>Statuses from public reports &amp; officials, each with its source and date. Report changes on WhatsApp.<br>Statuses are reports, not guarantees — check locally before a high pass in bad weather.</p>
 """
 
 GBCARD = """
@@ -485,6 +486,26 @@ def faq_jsonld(faqs):
             for q, a in faqs
         ],
     }, ensure_ascii=False)
+
+
+def fmt_day(iso):
+    try:
+        return datetime.fromisoformat(iso).strftime("%-d %B %Y")
+    except (ValueError, TypeError):
+        return ""
+
+
+def route_faqs(r, ex):
+    """First FAQ answer is generated from data.json so the visible FAQ and
+    FAQPage schema can never contradict the live status card."""
+    faqs = [list(f) for f in ex["faqs"]]
+    word = {"open": "Open", "closed": "Closed", "caution": "Open with caution"}.get(r["status"], r["status"])
+    faqs[0][1] = (
+        word + " — " + r["reason"] + ". " + r["detail"] +
+        " (Source: " + r["source"] + "; status updated " + fmt_day(r["updatedISO"]) +
+        ". Conditions can change within hours, so check this page again before a long drive.)"
+    )
+    return faqs
 
 
 def faq_html(faqs):
@@ -587,10 +608,11 @@ def route_page(r, routes_by_id):
     ex = ROUTE_EXTRA[r["id"]]
     fname = r["slug"] + "-road-status.html"
     canonical = BASE + "/" + fname
+    month = datetime.fromisoformat(r["updatedISO"]).strftime("%B %Y")
     desc = (r["name"] + " road update today — open or closed? Live status: " + r["reason"] +
-            ". Current weather and answers — North Live, November 2026.")
+            ". Current weather and answers — North Live, " + month + ".")
     if len(desc) > 160:  # keep meta descriptions <=160 chars (dated suffix dropped first)
-        desc = desc.replace(" — North Live, November 2026.", ".")
+        desc = desc.replace(" — North Live, " + month + ".", ".")
     meta = "Source: " + r["source"] + ("" if "2026" in r["source"] else " · 12 Nov 2026")
     sig = SIGNALS[ex["sig"]]
     alt = ""
@@ -611,12 +633,12 @@ def route_page(r, routes_by_id):
   <p class="ans">""" + r["detail"] + """</p>
   <p class="ans">""" + ex["context"] + """</p>""" + alt + """
   <a class="bigbtn" href=\"""" + WA + """\" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Report a change on WhatsApp</a>
-  """ + faq_html(ex["faqs"]) + """
+  """ + faq_html(route_faqs(r, ex)) + """
   <h2 class="sec">Related routes</h2>
   """ + related + """
   <a class="siglink" href=\"""" + sig["page"] + """\"><span class="tile"><i class="fa-solid fa-tower-cell"></i></span>Which SIM works in """ + sig["short"] + """?<span class="chev"><i class="fa-solid fa-arrow-right"></i></span></a>
   """ + GBCARD + FOOT + "</div>" + NAV
-    html = head(ex["title"], desc, canonical, faq_jsonld(ex["faqs"])) + body
+    html = head(ex["title"], desc, canonical, faq_jsonld(route_faqs(r, ex))) + body
     return html.replace("</body>", route_script(r) + "\n</body>")
 
 
@@ -667,28 +689,45 @@ def main():
     with open(os.path.join(HERE, "data.json"), encoding="utf-8") as f:
         data = json.load(f)
     routes_by_id = {r["id"]: r for r in data["routes"]}
-    made = []
+    newest = max(r["updatedISO"][:10] for r in data["routes"])
+    made = []  # (filename, lastmod) — honest per-page dates from data.json
     for r in data["routes"]:
         fn = r["slug"] + "-road-status.html"
         with open(os.path.join(HERE, fn), "w", encoding="utf-8") as f:
             f.write(route_page(r, routes_by_id))
-        made.append(fn)
+        made.append((fn, r["updatedISO"][:10]))
     for key, s in SIGNALS.items():
         with open(os.path.join(HERE, s["page"]), "w", encoding="utf-8") as f:
             f.write(signal_page(key, s, routes_by_id))
-        made.append(s["page"])
-    urls = [BASE + "/"] + [BASE + "/" + fn for fn in made]
+        made.append((s["page"], newest))
+    # Keep index.html's embedded fallback identical to data.json, so a failed
+    # fetch (or a crawler) never sees launch-day statuses.
+    idx_path = os.path.join(HERE, "index.html")
+    with open(idx_path, encoding="utf-8") as f:
+        idx = f.read()
+    idx = re.sub(r"var FALLBACK=\{.*?\};\n",
+                 "var FALLBACK=" + json.dumps(data, ensure_ascii=False) + ";\n",
+                 idx, count=1, flags=re.S)
+    idx = idx.replace(
+        "Launch data — statuses from public reports &amp; officials, 12 Nov 2026.",
+        "Statuses from public reports &amp; officials, each with its source and date.")
+    idx = re.sub(r'<span id="updText">Updated [^<]*</span>',
+                 '<span id="updText">Updated ' + fmt_day(newest + "T00:00:00+05:00") + "</span>",
+                 idx, count=1)
+    with open(idx_path, "w", encoding="utf-8") as f:
+        f.write(idx)
+    urls = [(BASE + "/", newest)] + [(BASE + "/" + fn, lm) for fn, lm in made]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    for u in urls:
-        sm.append("<url><loc>" + u + "</loc><lastmod>" + LASTMOD + "</lastmod></url>")
+    for u, lm in urls:
+        sm.append("<url><loc>" + u + "</loc><lastmod>" + lm + "</lastmod></url>")
     sm.append("</urlset>")
     with open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(sm) + "\n")
     with open(os.path.join(HERE, "robots.txt"), "w", encoding="utf-8") as f:
         f.write("User-agent: *\nAllow: /\n\nSitemap: " + BASE + "/sitemap.xml\n")
     print("generated:", len(made), "pages + sitemap.xml + robots.txt")
-    for fn in made:
+    for fn, _lm in made:
         print(" ", fn, os.path.getsize(os.path.join(HERE, fn)), "bytes")
 
 
