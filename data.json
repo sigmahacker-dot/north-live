@@ -1,9 +1,9 @@
 {
  "alert": {
-  "source": "Dawn, 13 Dec 2026 · PMD weekly weather outlook, issued 11 Dec 2026 (weather.gov.pk)",
-  "text": "Heavy snowfall has disrupted road connectivity and power in upper Gilgit-Baltistan, with around six inches of snow in upper Astore, Skardu, Ghanche, Kharmang and Shigar and heavy snowfall in parts of Ghizer, Hunza, Nagar, Diamer and Gilgit. The Karakoram Highway has been reopened to traffic, but sections in Khunjerab and Gojal remain hazardous and snow-covered link roads in upper areas pose further risks. District administrations are on high alert amid ongoing rainfall and snowfall in various districts, and a regional control room has been set up in Skardu. PMD's weekly outlook (issued 11 Dec) expects mainly cold and dry conditions with very cold weather in northern parts from Sun 13 to Thu 17 Dec — expect icy, slippery stretches, especially in the mornings, and check road status before travelling.",
-  "title": "Snow disruption — Gilgit-Baltistan, 13 Dec",
-  "updatedISO": "2026-12-13T08:25:00+05:00"
+  "source": "UrduPoint (APP), 14 Dec 2026, reporting PMD forecast · Dawn, 13 Dec 2026 (road position)",
+  "text": "Severe cold persists across Gilgit-Baltistan after the recent rain and snowfall. PMD expects cold and dry conditions over most districts for the next 48 hours, with clear skies, sharply dropping night temperatures and heavy frost, then a fresh westerly wave from Wed 16 to Sat 19 Dec bringing light to moderate snowfall in upper mountainous areas (particularly Thu and Fri) and light rain in the valleys. Skardu, Hunza and Astore will stay coldest, with lows of -16 to -5°C in Hunza, -14 to -7°C in Skardu and -12 to -7°C in Astore. Authorities advise avoiding unnecessary travel in bad weather and using snow chains and antifreeze on icy upper roads. On the roads, the Karakoram Highway was reopened to traffic (Dawn, 13 Dec) but Khunjerab and Gojal sections remain hazardous and snow-covered link roads in upper areas pose further risks — check road status before travelling.",
+  "title": "Severe cold — more snow forecast 16–19 Dec",
+  "updatedISO": "2026-12-15T08:25:00+05:00"
  },
  "routes": [
   {
@@ -111,5 +111,5 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   }
  ],
- "updated": "2026-12-13T08:25:00+05:00"
+ "updated": "2026-12-15T08:25:00+05:00"
 }
