@@ -1,9 +1,9 @@
 {
  "alert": {
-  "source": "UrduPoint (APP), 14 Dec 2026, reporting PMD forecast · Dawn, 13 Dec 2026 (road position)",
-  "text": "Severe cold persists across Gilgit-Baltistan after the recent rain and snowfall. PMD expects cold and dry conditions over most districts for the next 48 hours, with clear skies, sharply dropping night temperatures and heavy frost, then a fresh westerly wave from Wed 16 to Sat 19 Dec bringing light to moderate snowfall in upper mountainous areas (particularly Thu and Fri) and light rain in the valleys. Skardu, Hunza and Astore will stay coldest, with lows of -16 to -5°C in Hunza, -14 to -7°C in Skardu and -12 to -7°C in Astore. Authorities advise avoiding unnecessary travel in bad weather and using snow chains and antifreeze on icy upper roads. On the roads, the Karakoram Highway was reopened to traffic (Dawn, 13 Dec) but Khunjerab and Gojal sections remain hazardous and snow-covered link roads in upper areas pose further risks — check road status before travelling.",
-  "title": "Severe cold — more snow forecast 16–19 Dec",
-  "updatedISO": "2026-12-15T08:25:00+05:00"
+  "source": "PMD via UrduPoint, 15 Dec 2026 · Radio Pakistan (PMD forecast), 16 Dec 2026 · UrduPoint (APP), 14 Dec 2026, reporting PMD 16–19 Dec outlook · Dawn, 13 Dec 2026 (road position)",
+  "text": "Very cold conditions persist across Gilgit-Baltistan. The PMD forecast for Wednesday 16 Dec (UrduPoint, 15 Dec; Radio Pakistan, 16 Dec) expects cold and dry weather in most areas, with cloudy conditions and light rain and snowfall at isolated places in Gilgit-Baltistan. Recorded minimums reported on 15 Dec included Astore -11°C, Skardu and Gupis -9°C, Hunza -7°C and Gilgit -4°C. A fresh westerly wave from Wed 16 to Sat 19 Dec is still expected to bring light to moderate snowfall in upper mountainous areas, particularly Thu and Fri, and light rain in the valleys (PMD via UrduPoint, 14 Dec), with lows of -16 to -5°C in Hunza, -14 to -7°C in Skardu and -12 to -7°C in Astore. Authorities advise avoiding unnecessary travel in bad weather and using snow chains and antifreeze on icy upper roads. On the roads, the Karakoram Highway was reopened to traffic (Dawn, 13 Dec) but Khunjerab and Gojal sections remain hazardous and snow-covered link roads in upper areas pose further risks — check road status before travelling.",
+  "title": "Severe cold — light snow in GB today, more forecast to 19 Dec",
+  "updatedISO": "2026-12-16T08:25:00+05:00"
  },
  "routes": [
   {
@@ -111,5 +111,5 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   }
  ],
- "updated": "2026-12-15T08:25:00+05:00"
+ "updated": "2026-12-16T08:25:00+05:00"
 }
