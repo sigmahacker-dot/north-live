@@ -1,13 +1,13 @@
 {
  "alert": {
-  "source": "PMD via UrduPoint, 15 Dec 2026 · Radio Pakistan (PMD forecast), 16 Dec 2026 · UrduPoint (APP), 14 Dec 2026, reporting PMD 16–19 Dec outlook · Dawn, 13 Dec 2026 (road position)",
-  "text": "Very cold conditions persist across Gilgit-Baltistan. The PMD forecast for Wednesday 16 Dec (UrduPoint, 15 Dec; Radio Pakistan, 16 Dec) expects cold and dry weather in most areas, with cloudy conditions and light rain and snowfall at isolated places in Gilgit-Baltistan. Recorded minimums reported on 15 Dec included Astore -11°C, Skardu and Gupis -9°C, Hunza -7°C and Gilgit -4°C. A fresh westerly wave from Wed 16 to Sat 19 Dec is still expected to bring light to moderate snowfall in upper mountainous areas, particularly Thu and Fri, and light rain in the valleys (PMD via UrduPoint, 14 Dec), with lows of -16 to -5°C in Hunza, -14 to -7°C in Skardu and -12 to -7°C in Astore. Authorities advise avoiding unnecessary travel in bad weather and using snow chains and antifreeze on icy upper roads. On the roads, the Karakoram Highway was reopened to traffic (Dawn, 13 Dec) but Khunjerab and Gojal sections remain hazardous and snow-covered link roads in upper areas pose further risks — check road status before travelling.",
-  "title": "Severe cold — light snow in GB today, more forecast to 19 Dec",
-  "updatedISO": "2026-12-16T08:25:00+05:00"
+  "source": "Radio Pakistan (PMD forecast), 17 Dec 2026 · UrduPoint (PMD), 16 Dec 2026 · Pakistan Times (PMD weekly outlook), 17 Dec 2026 · UrduPoint (APP), 14 Dec 2026, reporting PMD 16–19 Dec outlook · Dawn, 13 Dec 2026 (road position)",
+  "text": "Very cold conditions persist across Gilgit-Baltistan. The PMD forecast for Thursday 17 Dec (UrduPoint, 16 Dec; Radio Pakistan, 17 Dec) expects partly cloudy weather with light rain and light snowfall at isolated places in Gilgit-Baltistan and Kashmir, and very cold conditions in upper areas. Minimums reported on 16 Dec included Astore -11°C, Gupis -10°C, Skardu -8°C, Bagrote -6°C and Hunza -3°C, with Gilgit at 0/7°C; Gilgit recorded -1°C on the morning of 17 Dec (Radio Pakistan). The westerly wave from Wed 16 to Sat 19 Dec is still expected to bring light to moderate snowfall in upper mountainous areas, particularly Thu and Fri, and light rain in the valleys (PMD via UrduPoint, 14 Dec). The PMD weekly outlook reported on 17 Dec points to a wider spell of rain and hill snow from Sunday 20 Dec, continuing in Gilgit-Baltistan, Kashmir and upper Khyber Pakhtunkhwa on Monday 21 and Tuesday 22 Dec (Pakistan Times, 17 Dec). Authorities advise avoiding unnecessary travel in bad weather and using snow chains and antifreeze on icy upper roads. On the roads, the Karakoram Highway was reopened to traffic (Dawn, 13 Dec) but Khunjerab and Gojal sections remain hazardous and snow-covered link roads in upper areas pose further risks — check road status before travelling.",
+  "title": "Severe cold — isolated light snow in GB today, rain/snow outlook to 22 Dec",
+  "updatedISO": "2026-12-17T08:25:00+05:00"
  },
  "routes": [
   {
-   "detail": "Mansehra district police closed the Naran–Babusar road on 11 Nov after heavy snowfall; more than four feet of snow has fallen and the pass is unlikely to reopen until next summer. The Kaghan Valley road to Naran is also closed: on 2 Dec the Mansehra district administration sealed the valley to all traffic until next summer.",
+   "detail": "Mansehra district police closed the Naran–Babusar road on 11 Nov after heavy snowfall; more than four feet of snow has fallen and the pass is unlikely to reopen until next summer. The Kaghan Valley road to Naran is also closed: on 2 Dec the Mansehra district administration sealed the valley to all traffic until next summer. Snow also fell at Babusar Top on 16 Dec during Hazara Division's third winter snowfall spell (UrduPoint, 16 Dec).",
    "id": "babusar",
    "lat": 35.15,
    "lon": 74.05,
@@ -15,9 +15,9 @@
    "reason": "Heavy snowfall — closed by police",
    "reports": null,
    "slug": "babusar-top",
-   "source": "District police / Dawn, 13 Nov 2026 · The Express Tribune, 15 Nov 2026 · Dawn, 2 Dec 2026 (Kaghan Valley closure)",
+   "source": "District police / Dawn, 13 Nov 2026 · The Express Tribune, 15 Nov 2026 · Dawn, 2 Dec 2026 (Kaghan Valley closure) · UrduPoint, 16 Dec 2026 (fresh snowfall)",
    "status": "closed",
-   "updatedISO": "2026-12-11T09:50:00+05:00"
+   "updatedISO": "2026-12-17T08:25:00+05:00"
   },
   {
    "detail": "The Karakoram Highway, blocked at several locations by landslides and heavy snowfall — including the 10 Dec rainfall-triggered landslide at Barseen in Kohistan near Diamer and the Kaga section (RD 309+600) reported by the NHA on 12 Dec — has been reopened to traffic, Dawn reported on 13 Dec. Conditions remain difficult: rainfall and snowfall are ongoing in various GB districts, administrations are on high alert, and snow-covered link roads in upper areas pose risks. Check the latest road position before setting out and expect icy stretches and clearance machinery.",
@@ -72,7 +72,7 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   },
   {
-   "detail": "On 2 Dec the Mansehra district administration closed Kaghan Valley to ALL traffic until next summer: the Mansehra–Naran–Jalkhad Road, which had been open up to Naran, is now closed from Plandrian with immediate effect (icy, hazardous conditions; notification by the Assistant Commissioner, Balakot, on NHA/KDA/police recommendation). The Naran–Saiful Malook road was already closed on 16 Nov until further orders. Temperatures are below zero; local residents may be allowed towards Naran in emergencies only with police approval. The Hassa landslide diversion of 14 Nov is superseded by this full closure. Heavy snowfall on 8–10 Dec stranded tourist vehicles on Shogran Road; KDA rescue teams were evacuating visitors. On 12 Dec unusually heavy December snowfall across Kaghan Valley, Naran and Shogran further intensified the cold and triggered glacier collapses at various locations in Kaghan Valley.",
+   "detail": "On 2 Dec the Mansehra district administration closed Kaghan Valley to ALL traffic until next summer: the Mansehra–Naran–Jalkhad Road, which had been open up to Naran, is now closed from Plandrian with immediate effect (icy, hazardous conditions; notification by the Assistant Commissioner, Balakot, on NHA/KDA/police recommendation). The Naran–Saiful Malook road was already closed on 16 Nov until further orders. Temperatures are below zero; local residents may be allowed towards Naran in emergencies only with police approval. The Hassa landslide diversion of 14 Nov is superseded by this full closure. Heavy snowfall on 8–10 Dec stranded tourist vehicles on Shogran Road; KDA rescue teams were evacuating visitors. On 12 Dec unusually heavy December snowfall across Kaghan Valley, Naran and Shogran further intensified the cold and triggered glacier collapses at various locations in Kaghan Valley. Fresh snowfall continued on 16–17 Dec: The Express Tribune reported on 17 Dec that a third December spell had taken Naran to -10°C, Kaghan to -5°C and Shogran to -2°C, with accumulated snowfall reaching four feet in Naran, one foot in Kaghan and Shogran, and two to three feet at higher-altitude locations.",
    "id": "naran",
    "lat": 34.91,
    "lon": 73.65,
@@ -80,9 +80,9 @@
    "reason": "Valley sealed — closed to all traffic until next summer",
    "reports": null,
    "slug": "naran",
-   "source": "Dawn, 2 Dec 2026 · The Express Tribune, 2 Dec 2026 · 92 News, 10 Dec 2026 · The Express Tribune, 12 Dec 2026",
+   "source": "Dawn, 2 Dec 2026 · The Express Tribune, 2 Dec 2026 · 92 News, 10 Dec 2026 · The Express Tribune, 12 Dec 2026 · The Express Tribune, 17 Dec 2026 (fresh snowfall)",
    "status": "closed",
-   "updatedISO": "2026-12-12T08:25:00+05:00"
+   "updatedISO": "2026-12-17T08:25:00+05:00"
   },
   {
    "detail": "Heavy snowfall in Ghizer district on Thu 10 Dec made roads extremely slippery and several vehicles were stranded; road connectivity to remote areas was also disrupted. On 13 Dec Dawn reported heavy snowfall in parts of Ghizer (along with Hunza, Nagar, Diamer and Gilgit) paralysing routine life, with snow-covered link roads in upper areas posing further risks to commuters. Advisory: icy patches after Gahkuch before 10am in winter — drive slow and avoid unnecessary travel until roads are cleared.",
@@ -111,5 +111,5 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   }
  ],
- "updated": "2026-12-16T08:25:00+05:00"
+ "updated": "2026-12-17T08:25:00+05:00"
 }
