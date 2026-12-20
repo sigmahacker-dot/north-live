@@ -1,9 +1,9 @@
 {
  "alert": {
-  "source": "Business Recorder (PMD forecast), 18 Dec 2026 · Geo News (PMD), 18 Dec 2026 · Dawn, 18 Dec 2026 (fresh snowfall / slippery roads) · Dawn, 13 Dec 2026 (KKH reopening)",
-  "text": "A new western disturbance is forecast to bring a wet spell to Gilgit-Baltistan from Sunday 20 to Tuesday 22 Dec. The PMD forecast reported on 18 Dec (Business Recorder; Geo News) expects rain, thunderstorms and snowfall, with isolated heavy falls, in Diamir, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar during 20–22 Dec, after the system enters Balochistan on 19 Dec and spreads to upper parts on 20 Dec. Moderate to heavy rain/snow could trigger landslides and avalanches and close vulnerable roads in Gilgit-Baltistan; snowfall could make roads slippery in Astore, Hunza and Skardu (and Naran/Kaghan) from the night of 20 Dec to the morning of 22 Dec, with daytime temperatures dropping 3–5°C. This follows fresh snowfall on Wednesday 16 Dec in Skardu, Astore, Kharmang, Shigar, Ghanche and Ghizer and upper Hunza, Nagar, Gilgit and Diamer, which left the Khunjerab section of the Karakoram Highway and remote link roads slippery (Dawn, 18 Dec). The KKH itself was reopened to traffic on 13 Dec (Dawn), but Khunjerab/Gojal sections remain hazardous — avoid unnecessary travel in the 20–22 Dec spell, use snow chains/antifreeze on icy upper roads, and check road status before travelling.",
-  "title": "Wet spell warning — rain/snow, isolated heavy falls in GB 20–22 Dec; Khunjerab section slippery",
-  "updatedISO": "2026-12-18T08:25:00+05:00"
+  "source": "The Express Tribune (PMD warning), 19 Dec 2026 · Business Recorder (PMD forecast), 18 Dec 2026 · Dawn, 18 Dec 2026 (fresh snowfall / slippery roads) · Dawn, 13 Dec 2026 (KKH reopening)",
+  "text": "The wet spell is now arriving: the PMD warned on Saturday 19 Dec (The Express Tribune) that a western disturbance entering western Balochistan on Saturday evening/night would grip upper and central parts on Sunday 20 Dec, with Gilgit-Baltistan very cold and cloudy and intermittent rain and snowfall on Sunday, moderate to heavy falls at isolated places — moderate to heavy rain/snow may cause road closures, slippery roads, landslides and avalanches in vulnerable areas of GB (and Naran/Kaghan). The earlier PMD forecast reported on 18 Dec (Business Recorder) expects rain, thunderstorms and snowfall, with isolated heavy falls, in Diamir, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar during 20–22 Dec, with snowfall making roads slippery in Astore, Hunza and Skardu (and Naran/Kaghan) from the night of 20 Dec to the morning of 22 Dec and daytime temperatures dropping 3–5°C. Saturday's recorded minima included Astore -11°C, Gupis -9°C, and Skardu and Hunza -4°C (The Express Tribune, 19 Dec). This follows fresh snowfall on Wednesday 16 Dec in Skardu, Astore, Kharmang, Shigar, Ghanche and Ghizer and upper Hunza, Nagar, Gilgit and Diamer, which left the Khunjerab section of the Karakoram Highway and remote link roads slippery (Dawn, 18 Dec). The KKH itself was reopened to traffic on 13 Dec (Dawn), but Khunjerab/Gojal sections remain hazardous — avoid unnecessary travel in the 20–22 Dec spell, use snow chains/antifreeze on icy upper roads, and check road status before travelling.",
+  "title": "Wet spell arriving — intermittent rain/snow in GB today, moderate to heavy falls at isolated places; Khunjerab section slippery",
+  "updatedISO": "2026-12-20T08:25:00+05:00"
  },
  "routes": [
   {
@@ -111,5 +111,5 @@
    "updatedISO": "2026-11-12T08:30:00+05:00"
   }
  ],
- "updated": "2026-12-19T08:25:00+05:00"
+ "updated": "2026-12-20T08:25:00+05:00"
 }
