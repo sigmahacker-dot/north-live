@@ -1,9 +1,9 @@
 {
  "alert": {
-  "source": "The Express Tribune (PMD warning), 19 Dec 2026 · Business Recorder (PMD forecast), 18 Dec 2026 · Dawn, 18 Dec 2026 (fresh snowfall / slippery roads) · Dawn, 13 Dec 2026 (KKH reopening)",
-  "text": "The wet spell is now arriving: the PMD warned on Saturday 19 Dec (The Express Tribune) that a western disturbance entering western Balochistan on Saturday evening/night would grip upper and central parts on Sunday 20 Dec, with Gilgit-Baltistan very cold and cloudy and intermittent rain and snowfall on Sunday, moderate to heavy falls at isolated places — moderate to heavy rain/snow may cause road closures, slippery roads, landslides and avalanches in vulnerable areas of GB (and Naran/Kaghan). The earlier PMD forecast reported on 18 Dec (Business Recorder) expects rain, thunderstorms and snowfall, with isolated heavy falls, in Diamir, Astore, Ghizer, Skardu, Hunza, Gilgit, Ghanche and Shigar during 20–22 Dec, with snowfall making roads slippery in Astore, Hunza and Skardu (and Naran/Kaghan) from the night of 20 Dec to the morning of 22 Dec and daytime temperatures dropping 3–5°C. Saturday's recorded minima included Astore -11°C, Gupis -9°C, and Skardu and Hunza -4°C (The Express Tribune, 19 Dec). This follows fresh snowfall on Wednesday 16 Dec in Skardu, Astore, Kharmang, Shigar, Ghanche and Ghizer and upper Hunza, Nagar, Gilgit and Diamer, which left the Khunjerab section of the Karakoram Highway and remote link roads slippery (Dawn, 18 Dec). The KKH itself was reopened to traffic on 13 Dec (Dawn), but Khunjerab/Gojal sections remain hazardous — avoid unnecessary travel in the 20–22 Dec spell, use snow chains/antifreeze on icy upper roads, and check road status before travelling.",
-  "title": "Wet spell arriving — intermittent rain/snow in GB today, moderate to heavy falls at isolated places; Khunjerab section slippery",
-  "updatedISO": "2026-12-20T08:25:00+05:00"
+  "source": "Dawn, 21 Dec 2026 (KKH closed at Mattabanda; Khunjerab/Gojal disrupted) · Business Recorder / APP, 20–21 Dec 2026 (heavy snowfall, Astore) · The Express Tribune (PMD warning), 19 Dec 2026",
+  "text": "The Karakoram Highway is closed to all kinds of traffic after a landslide at Mattabanda in Lower Kohistan (Pattan police station jurisdiction), leaving thousands of passengers stranded, Dawn reported on Monday 21 Dec, citing Lower Kohistan police. Intermittent snowfall and rain continued in upper Gilgit-Baltistan on Sunday 20 Dec, with more snowfall in Astore, Skardu, Ghanche, Ghizer, Hunza, Nagar, Kharmang and Shigar and temperatures dropping to -20°C in some areas (Dawn, 21 Dec). Traffic on the KKH's Khunjerab and Gojal sections remained disrupted as heavy snowfall made the road slippery and dangerous, and Pakistan–China traffic through Khunjerab Pass remained partially suspended (Dawn, 21 Dec). In Astore, about six inches of fresh snow was recorded at the district headquarters and more than three and a half feet in upper areas including Deosai, Kamri, Minimarg, Mir Malik, Chilam, Darel and Rupal (Business Recorder / APP, 20–21 Dec); that report said all Astore link roads were open to all traffic at the time, while Dawn on 21 Dec quoted an Astore resident saying road links to upper areas including Minimarg, Chilum, Kamri, Tatowal, Domal, Rattu and Mirmalik were either blocked or only temporarily opened, making travel dangerous. The PMD forecast rain and snowfall in upper and central parts from Saturday to Monday (Dawn, 21 Dec), and the earlier PMD warning (The Express Tribune, 19 Dec) said moderate to heavy rain/snow could cause road closures, slippery roads, landslides and avalanches in vulnerable areas of GB. The GB Communication and Works Department said all available resources were being used to restore roads and remove snow (Dawn, 21 Dec). Do not set out on the KKH until the Mattabanda blockage is confirmed cleared — no reopening time was reported.",
+  "title": "KKH CLOSED at Mattabanda landslide — thousands stranded; Khunjerab traffic partially suspended, snow continues in GB",
+  "updatedISO": "2026-12-21T08:25:00+05:00"
  },
  "routes": [
   {
@@ -20,46 +20,46 @@
    "updatedISO": "2026-12-19T08:25:00+05:00"
   },
   {
-   "detail": "The Karakoram Highway, blocked at several locations by landslides and heavy snowfall — including the 10 Dec rainfall-triggered landslide at Barseen in Kohistan near Diamer and the Kaga section (RD 309+600) reported by the NHA on 12 Dec — has been reopened to traffic, Dawn reported on 13 Dec. Conditions remain difficult: fresh snowfall fell on Wednesday 16 Dec in upper Gilgit and Diamer (among other districts), leaving remote link roads slippery (Dawn, 18 Dec), and a further PMD wet spell with rain/snow and isolated heavy falls is forecast for Diamir and Gilgit on 20–22 Dec, with landslide/avalanche risk in vulnerable areas (Business Recorder, 18 Dec). Check the latest road position before setting out and expect icy stretches and clearance machinery.",
+   "detail": "The Karakoram Highway is closed to all kinds of traffic following a landslide at Mattabanda in Lower Kohistan, Khyber Pakhtunkhwa (Pattan police station jurisdiction), leaving thousands of passengers stranded, Dawn reported on Monday 21 Dec, citing Lower Kohistan police. No reopening time was reported. Intermittent snowfall and rain continued in upper Gilgit-Baltistan on Sunday 20 Dec and temperatures dropped to -20°C in some areas (Dawn, 21 Dec); the PMD forecast rain and snowfall in upper and central parts from Saturday to Monday. This is a new closure after the highway had been reopened to traffic on 13 Dec following earlier landslide/snow blockages including Barseen in Kohistan and the Kaga section (Dawn, 13 Dec). Fresh snowfall on 16 Dec had left remote link roads slippery (Dawn, 18 Dec). Do not set out until the Mattabanda blockage is confirmed cleared, and check the latest road position before travelling.",
    "id": "kkh-chilas-gilgit",
    "lat": 35.42,
    "lon": 74.09,
    "name": "KKH — Chilas to Gilgit",
-   "reason": "Reopened to traffic after landslide/snow blockages — travel with caution",
+   "reason": "Closed to all traffic — landslide at Mattabanda, Lower Kohistan; thousands stranded",
    "reports": null,
    "slug": "kkh-chilas-gilgit",
-   "source": "Dawn, 18 Dec 2026 (fresh snowfall) · Business Recorder (PMD), 18 Dec 2026 (20–22 Dec outlook) · Dawn, 13 Dec 2026 · The Express Tribune, 12 Dec 2026 (NHA spokesperson) · Dawn, 11 Dec 2026",
-   "status": "caution",
-   "updatedISO": "2026-12-18T08:25:00+05:00"
+   "source": "Dawn, 21 Dec 2026 (Mattabanda closure) · Business Recorder / APP, 20–21 Dec 2026 · Dawn, 18 Dec 2026 · Dawn, 13 Dec 2026 (earlier reopening)",
+   "status": "closed",
+   "updatedISO": "2026-12-21T08:25:00+05:00"
   },
   {
-   "detail": "The Karakoram Highway has been reopened to traffic after landslides and heavy snowfall blocked it at several locations, Dawn reported on 13 Dec — but sections of the KKH in Khunjerab and Gojal remain hazardous, and snow-covered link roads in upper areas pose further risks. Fresh snowfall on Wednesday 16 Dec in upper Hunza, Nagar and Gilgit (among other districts) has left the Khunjerab section of the KKH and remote link roads slippery, Dawn reported on 18 Dec. Earlier, GB police had closed the highway after a landslide at Hassanabad in Hunza on Thu 10 Dec, landslides disrupted traffic at Pissan in Nagar, traffic was suspended on sections in Gojal following snowfall, and heavy snowfall shut the Khunjerab Pass road (Pak-China Highway) to all traffic, temporarily suspending cross-border trade with China; on 12 Dec the NHA said heavy machinery was clearing snow along the Sost–Khunjerab Top route. No resumption of cross-border trade had been reported by 13 Dec morning — confirm locally before heading beyond Sost. Heavy snow from 5–6 Dec had already made the road beyond Dhee towards Khunjerab Top unsafe for motorcycles and small vehicles, with four-wheel-drive vehicles able to navigate the snow-packed road. A further PMD wet spell with rain/snow and isolated heavy falls is forecast for Hunza and Gilgit on 20–22 Dec (Business Recorder, 18 Dec).",
+   "detail": "Traffic on the KKH's Khunjerab and Gojal sections remained disrupted as heavy snowfall made the road slippery and dangerous, and traffic between Pakistan and China through Khunjerab Pass remained partially suspended, Dawn reported on Monday 21 Dec, quoting a Sost resident. More snowfall was reported in Hunza and Nagar on Sunday 20 Dec (Dawn, 21 Dec), after fresh snowfall on Wednesday 16 Dec in upper Hunza, Nagar and Gilgit had left the Khunjerab section and remote link roads slippery (Dawn, 18 Dec). Access from the south is also cut: the KKH is closed to all traffic at Mattabanda in Lower Kohistan after a landslide, with thousands stranded and no reopening time reported (Dawn, 21 Dec). Earlier, the KKH had been reopened on 13 Dec after landslides at Hassanabad in Hunza and Pissan in Nagar and snow-suspended sections in Gojal, and on 12 Dec the NHA said heavy machinery was clearing snow along the Sost–Khunjerab Top route. Confirm locally before heading beyond Sost.",
    "id": "kkh-gilgit-khunjerab",
    "lat": 36.85,
    "lon": 75.42,
    "name": "KKH — Gilgit to Khunjerab",
-   "reason": "KKH reopened, but Khunjerab section slippery after fresh snow — Gojal hazardous",
+   "reason": "Khunjerab/Gojal traffic disrupted, slippery and dangerous — Pakistan–China traffic partially suspended; lower KKH closed at Mattabanda",
    "reports": null,
    "slug": "kkh-gilgit-khunjerab",
-   "source": "Dawn, 18 Dec 2026 (fresh snowfall / slippery Khunjerab section) · Business Recorder (PMD), 18 Dec 2026 (20–22 Dec outlook) · Dawn, 13 Dec 2026 · The Express Tribune, 12 Dec 2026 (NHA) · Dawn, 11 Dec 2026 · UrduPoint, 11 Dec 2026 · Dawn, 6 Dec 2026",
+   "source": "Dawn, 21 Dec 2026 (Khunjerab/Gojal disrupted; Mattabanda closure) · Dawn, 18 Dec 2026 (slippery Khunjerab section) · Dawn, 13 Dec 2026 · The Express Tribune, 12 Dec 2026 (NHA)",
    "status": "caution",
-   "updatedISO": "2026-12-18T08:25:00+05:00"
+   "updatedISO": "2026-12-21T08:25:00+05:00"
   },
   {
-   "detail": "Landslides and mudslides blocked the Gilgit–Skardu road at several points during the rain and snowfall spell that began on the night of 6 Dec and continued on Fri 11 Dec, stranding passengers and goods transporters on both sides. No official reopening update had been reported by the morning of 13 Dec, and no reopening was reported in the 18 Dec Dawn update. On 13 Dec Dawn reported around six inches of snow in upper Skardu, Shigar, Ghanche and Kharmang, with access to upper Baltistan disrupted and roads slippery and dangerous; the communication and works department has set up a regional control room in Skardu amid ongoing rainfall and snowfall. Fresh snowfall again fell on Wednesday 16 Dec in Skardu, Kharmang, Shigar and Ghanche, leaving remote link roads slippery (Dawn, 18 Dec); that night a jeep travelling from Kharmang to Skardu slipped on snow/frozen ice between Baghicha and Bandokh and plunged into the Indus, killing four passengers (Dawn, 18 Dec). A further PMD wet spell with rain/snow and isolated heavy falls is forecast for Skardu, Ghanche and Shigar on 20–22 Dec, with landslide/avalanche risk (Business Recorder, 18 Dec). Confirm the road position locally before travelling. In normal winter conditions this road is rockfall-prone near Stak: travel in daylight and check before night driving.",
+   "detail": "Landslides and mudslides blocked the Gilgit–Skardu road at several points during the rain and snowfall spell that began on the night of 6 Dec and continued on Fri 11 Dec, stranding passengers and goods transporters on both sides, and no official reopening update has been reported since. More snowfall was reported in Skardu, Ghanche, Kharmang and Shigar on Sunday 20 Dec (Dawn, 21 Dec), after fresh snowfall on Wednesday 16 Dec had left remote link roads slippery (Dawn, 18 Dec). Business Recorder / APP (20–21 Dec) warned that if snowfall continued at the same pace, roads including Skardu Road could close at different locations due to heavy snow, avalanches and landslides, with PMD rain/snow likely to continue in parts of GB for the next two days from that report. Access via the KKH is also cut by the Mattabanda landslide closure in Lower Kohistan (Dawn, 21 Dec). Confirm the road position locally before travelling; in normal winter conditions this road is rockfall-prone near Stak — travel in daylight.",
    "id": "skardu-road",
    "lat": 35.3,
    "lon": 75.63,
    "name": "Skardu Road (S-1)",
-   "reason": "Blocked by landslides/mudslides at several points (reported 11 Dec)",
+   "reason": "Blocked by landslides/mudslides at several points (reported 11 Dec) — fresh snow in Skardu, no reopening reported; KKH access closed at Mattabanda",
    "reports": null,
    "slug": "skardu",
-   "source": "Dawn, 18 Dec 2026 (fresh snowfall, slippery link roads) · Business Recorder (PMD), 18 Dec 2026 (20–22 Dec outlook) · Dawn, 13 Dec 2026 · UrduPoint, 11 Dec 2026",
+   "source": "Dawn, 21 Dec 2026 (fresh snowfall; Mattabanda KKH closure) · Business Recorder / APP, 20–21 Dec 2026 · Dawn, 18 Dec 2026 · Dawn, 13 Dec 2026 · UrduPoint, 11 Dec 2026",
    "status": "closed",
-   "updatedISO": "2026-12-18T08:25:00+05:00"
+   "updatedISO": "2026-12-21T08:25:00+05:00"
   },
   {
-   "detail": "Closed for winter from both the Skardu and Astore sides; normally reopens in June.",
+   "detail": "Closed for winter from both the Skardu and Astore sides; normally reopens in June. Upper Astore areas including Deosai received more than three and a half feet of fresh snowfall in the current spell (Business Recorder / APP, 20–21 Dec).",
    "id": "deosai",
    "lat": 35.0,
    "lon": 75.22,
@@ -67,9 +67,9 @@
    "reason": "Snow covered — seasonal closure",
    "reports": null,
    "slug": "deosai",
-   "source": "Seasonal status",
+   "source": "Business Recorder / APP, 20–21 Dec 2026 (fresh snowfall) · Seasonal status",
    "status": "closed",
-   "updatedISO": "2026-11-12T08:30:00+05:00"
+   "updatedISO": "2026-12-21T08:25:00+05:00"
   },
   {
    "detail": "On 2 Dec the Mansehra district administration closed Kaghan Valley to ALL traffic until next summer: the Mansehra–Naran–Jalkhad Road, which had been open up to Naran, is now closed from Plandrian with immediate effect (icy, hazardous conditions; notification by the Assistant Commissioner, Balakot, on NHA/KDA/police recommendation). The Naran–Saiful Malook road was already closed on 16 Nov until further orders. Temperatures are below zero; local residents may be allowed towards Naran in emergencies only with police approval. The Hassa landslide diversion of 14 Nov is superseded by this full closure. Heavy snowfall on 8–10 Dec stranded tourist vehicles on Shogran Road; KDA rescue teams were evacuating visitors. On 12 Dec unusually heavy December snowfall across Kaghan Valley, Naran and Shogran further intensified the cold and triggered glacier collapses at various locations in Kaghan Valley. Fresh snowfall continued on 16–17 Dec: The Express Tribune reported on 17 Dec that a third December spell had taken Naran to -10°C, Kaghan to -5°C and Shogran to -2°C, with accumulated snowfall reaching four feet in Naran, one foot in Kaghan and Shogran, and two to three feet at higher-altitude locations. Dawn reported on 19 Dec that upper Hazara is seeing its coldest December in almost a decade, with daytime temperatures of -4 to -8°C and night-time temperatures of -12 to -14°C recorded at the Saiful Muluk meteorological station; the massive glacier along the Mansehra-Naran-Jalkhad Road at Kali Mitti started rolling down in early December (usually an early/mid-February phenomenon), the Kaghan tourism season ended in mid-November after the first snowfall, and the Naran–Saiful Muluk road closed almost a month earlier than in previous years.",
@@ -85,20 +85,20 @@
    "updatedISO": "2026-12-19T08:25:00+05:00"
   },
   {
-   "detail": "Heavy snowfall in Ghizer district on Thu 10 Dec made roads extremely slippery and several vehicles were stranded; road connectivity to remote areas was also disrupted. On 13 Dec Dawn reported heavy snowfall in parts of Ghizer (along with Hunza, Nagar, Diamer and Gilgit) paralysing routine life, with snow-covered link roads in upper areas posing further risks to commuters. Fresh snowfall fell again in Ghizer and upper Gilgit on Wednesday 16 Dec, leaving remote link roads slippery (Dawn, 18 Dec). A further PMD wet spell with rain/snow and isolated heavy falls is forecast for Ghizer and Gilgit on 20–22 Dec (Business Recorder, 18 Dec). Advisory: icy patches after Gahkuch before 10am in winter — drive slow and avoid unnecessary travel until roads are cleared.",
+   "detail": "More snowfall was reported in Ghizer on Sunday 20 Dec as intermittent snowfall and rain continued in upper Gilgit-Baltistan and temperatures dropped to -20°C in some areas (Dawn, 21 Dec). Heavy snowfall in Ghizer district on Thu 10 Dec made roads extremely slippery and several vehicles were stranded; road connectivity to remote areas was also disrupted. On 13 Dec Dawn reported heavy snowfall in parts of Ghizer (along with Hunza, Nagar, Diamer and Gilgit) paralysing routine life, with snow-covered link roads in upper areas posing further risks to commuters. Fresh snowfall fell again in Ghizer and upper Gilgit on Wednesday 16 Dec, leaving remote link roads slippery (Dawn, 18 Dec). Advisory: icy patches after Gahkuch before 10am in winter — drive slow and avoid unnecessary travel until roads are cleared.",
    "id": "gilgit-ghizer",
    "lat": 36.18,
    "lon": 73.77,
    "name": "Gilgit to Ghizer",
-   "reason": "Heavy snowfall — roads extremely slippery, vehicles stranded",
+   "reason": "Fresh snowfall in Ghizer — roads slippery and dangerous, avoid unnecessary travel",
    "reports": null,
    "slug": "gilgit-ghizer",
-   "source": "Dawn, 18 Dec 2026 (fresh snowfall) · Business Recorder (PMD), 18 Dec 2026 (20–22 Dec outlook) · Dawn, 13 Dec 2026 · Dawn, 11 Dec 2026",
+   "source": "Dawn, 21 Dec 2026 (fresh snowfall in Ghizer) · Dawn, 18 Dec 2026 · Dawn, 13 Dec 2026",
    "status": "caution",
-   "updatedISO": "2026-12-18T08:25:00+05:00"
+   "updatedISO": "2026-12-21T08:25:00+05:00"
   },
   {
-   "detail": "The Raikot–Tattu jeep track runs in winter only in good weather; confirm with local jeep operators before going.",
+   "detail": "The Raikot–Tattu jeep track runs in winter only in good weather; confirm with local jeep operators before going. Note the KKH approach is currently closed to all traffic at Mattabanda in Lower Kohistan after a landslide, with thousands stranded and no reopening time reported (Dawn, 21 Dec).",
    "id": "fairy-meadows",
    "lat": 35.38,
    "lon": 74.6,
@@ -106,10 +106,10 @@
    "reason": "Jeep track — winter conditions",
    "reports": null,
    "slug": "fairy-meadows",
-   "source": "North Live advisory",
+   "source": "Dawn, 21 Dec 2026 (KKH closed at Mattabanda)",
    "status": "caution",
-   "updatedISO": "2026-11-12T08:30:00+05:00"
+   "updatedISO": "2026-12-21T08:25:00+05:00"
   }
  ],
- "updated": "2026-12-20T08:25:00+05:00"
+ "updated": "2026-12-21T08:25:00+05:00"
 }
