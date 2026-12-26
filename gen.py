@@ -199,7 +199,7 @@ ROUTE_EXTRA = {
     "gilgit-ghizer": {
         "title": "Is the Gilgit–Ghizer Road Open Today? Live Status — North Live",
         "h1": "Is the Gilgit to Ghizer Road Open Today?",
-        "context": "The Gilgit–Ghizer road follows the Gilgit River west through Singul and Gahkuch towards Phander's trout streams and, in summer, over Shandur to Chitral. In winter it is a lifeline for Ghizer's villages — open, but demanding respect on icy morning bends.",
+        "context": "The Gilgit–Ghizer road follows the Gilgit River west through Singul and Gahkuch towards Phander's trout streams and, in summer, over Shandur to Chitral. In winter it is a lifeline for Ghizer's villages, but heavy snow spells can block its upper sections — check the live status above before travelling.",
         "alt": "",
         "sig": "gilgit", "related": ["kkh-gilgit-khunjerab", "kkh-chilas-gilgit", "fairy-meadows", "skardu-road"],
         "faqs": [
@@ -208,7 +208,7 @@ ROUTE_EXTRA = {
             ["How far is Gahkuch from Gilgit?",
              "Gahkuch, the main town of Ghizer district, is about 72 km from Gilgit city — roughly 2 to 3 hours by road along the Gilgit River."],
             ["Is Shandur Pass open in winter?",
-             "No. Shandur Top (about 3,700m), which connects Ghizer with Chitral, is a seasonal pass that closes with winter snow — typically from around November to May. The lower Gilgit–Ghizer road up to Gahkuch and Phander stays open."],
+             "No. Shandur Top (about 3,700m), which connects Ghizer with Chitral, is a seasonal pass that closes with winter snow — typically from around November to May. The lower Gilgit–Ghizer road towards Gahkuch and Phander normally stays usable in winter, but heavy snow can block upper sections and link roads — check the live status above before travelling."],
             ["Any winter driving tips for the Ghizer road?",
              "Watch for black ice on shaded bends before mid-morning, keep speeds low on the river-side sections, and carry chains if you are heading beyond Gahkuch towards Phander or Gupis in a cold spell."],
         ],
